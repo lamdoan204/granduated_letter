@@ -1,0 +1,303 @@
+.page {
+  width: min(100%, 72rem);
+  min-height: 100vh;
+  margin-inline: auto;
+  padding: clamp(1rem, 4vw, 2.5rem);
+  box-sizing: border-box;
+  color: #203937;
+  font-family: system-ui, sans-serif;
+}
+
+.header,
+.actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.header {
+  justify-content: space-between;
+}
+
+.header h1,
+.login h1 {
+  margin: 0;
+  font-size: clamp(1.5rem, 4vw, 2rem);
+}
+
+.columns,
+.fields,
+.scheduleFields {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.columns {
+  align-items: start;
+  margin-bottom: 1rem;
+}
+
+.panel,
+.login {
+  min-width: 0;
+  padding: clamp(1rem, 3vw, 1.5rem);
+  border: 1px solid #ded8c9;
+  border-radius: 1rem;
+  background: #fffcf5;
+}
+
+.login {
+  display: grid;
+  gap: 1rem;
+  max-width: 25rem;
+  margin: 8vh auto 0;
+}
+
+.panel h2 {
+  margin: 0 0 1rem;
+  font-size: 1.2rem;
+}
+
+.panel fieldset {
+  display: grid;
+  min-width: 0;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.panel label,
+.login label {
+  display: grid;
+  gap: 0.35rem;
+  min-width: 0;
+  font-weight: 600;
+}
+
+.panel :is(input, textarea, select),
+.login input {
+  width: 100%;
+  min-width: 0;
+  padding: 0.55rem 0.65rem;
+  box-sizing: border-box;
+  border: 1px solid #9caaa3;
+  border-radius: 0.4rem;
+  background: #fff;
+  color: inherit;
+  font: inherit;
+  font-weight: 400;
+}
+
+.panel textarea {
+  resize: vertical;
+}
+
+.formSection,
+.item {
+  display: grid;
+  gap: 0.8rem;
+  min-width: 0;
+}
+
+.formSection {
+  padding-top: 1rem;
+  border-top: 1px solid #ded8c9;
+}
+
+.formSection h3 {
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+.hint {
+  margin: 0;
+  color: #52645e;
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.item {
+  border: 1px solid #ded8c9;
+  border-radius: 0.5rem;
+  padding: 0.75rem;
+  background: #fff;
+}
+
+.formSection > button,
+.item > button {
+  justify-self: start;
+}
+
+.posterPreview {
+  width: 100%;
+  max-width: 260px;
+  justify-self: center;
+}
+
+.eventPosterPreview {
+  max-width: 280px;
+}
+
+.previewCaption {
+  margin: 0 0 .5rem;
+  text-align: center;
+  font-size: .875rem;
+  font-weight: 600;
+  color: #52645e;
+}
+
+:is(.header, .panel, .login, .dialogBar) button {
+  min-height: 2.5rem;
+  padding: 0.45rem 0.75rem;
+  border: 1px solid #9caaa3;
+  border-radius: 0.4rem;
+  background: #fff;
+  color: #203937;
+  font: inherit;
+  cursor: pointer;
+}
+
+:is(.header, .panel, .login) button:disabled {
+  opacity: 0.55;
+  cursor: wait;
+}
+
+:is(.panel, .login) .primary {
+  border-color: #21564c;
+  background: #21564c;
+  color: #fff;
+}
+
+.panel .danger,
+.feedback [role='alert'] {
+  color: #952b34;
+}
+
+.feedback p {
+  margin: 0.5rem 0 1rem;
+}
+
+.photo {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 0.5rem;
+}
+
+.photo label {
+  width: 100%;
+}
+
+.photo img {
+  display: block;
+  max-width: 100%;
+  max-height: 10rem;
+  border-radius: 0.4rem;
+  object-fit: contain;
+}
+
+.guests {
+  margin: 1rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.guests li {
+  display: grid;
+  gap: 0.65rem;
+  padding: 0.9rem 0;
+  border-top: 1px solid #ded8c9;
+  overflow-wrap: anywhere;
+}
+
+.guests p {
+  margin: 0.25rem 0 0;
+}
+
+.excerpt {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.dialog {
+  box-sizing: border-box;
+  width: min(390px, 100%);
+  max-width: 100%;
+  max-height: 90dvh;
+  margin: auto;
+  padding: 0;
+  border: 0;
+  border-radius: 0.75rem;
+  background: #fffaf0;
+  color: inherit;
+  overscroll-behavior: contain;
+}
+
+.dialog::backdrop {
+  background: rgb(15 30 27 / 70%);
+}
+
+.dialogBar {
+  position: sticky;
+  z-index: 10;
+  top: 0;
+  display: flex;
+  justify-content: flex-end;
+  padding: 0.5rem;
+  background: #fffaf0;
+  border-bottom: 1px solid #ded8c9;
+}
+
+@media (max-width: 760px) {
+  .columns {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 430px) {
+  .fields {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 340px) {
+  .scheduleFields {
+    grid-template-columns: 1fr;
+  }
+}
+
+.shortcuts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem 1rem;
+  margin-top: 1rem;
+}
+.shortcuts a {
+  color: #68351d;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  font-weight: 600;
+  font-size: .9rem;
+}
+.panel + .panel { margin-top: 1rem; }
+.formSection, .formSection h3, .panel { scroll-margin-top: 1rem; }
+.guests + .wishList, .wishList {
+  margin: 1rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+.wishList li {
+  display: grid;
+  gap: 0.65rem;
+  padding: 0.9rem 0;
+  border-top: 1px solid #ded8c9;
+  overflow-wrap: anywhere;
+}
+.wishList p {
+  margin: 0.25rem 0 0;
+  white-space: pre-wrap;
+}

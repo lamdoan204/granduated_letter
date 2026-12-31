@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1000" viewBox="0 0 720 1000" role="img" aria-labelledby="title description">
+  <title id="title">Sơ đồ từ cổng trường HCM-UTE đến hội trường lớn</title>
+  <desc id="description">Từ cổng Võ Văn Ngân, đi bộ theo đường bên trái đến hội trường. Nếu đi xe máy, rẽ phải vào bãi giữ xe, sau đó đi bộ theo đường phía trên sân bóng về hội trường. Hai vị trí cửa hàng tiện lợi được đánh dấu. Sơ đồ minh họa không theo tỷ lệ.</desc>
+  <defs>
+    <pattern id="paper" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle fill="#bbab91" opacity=".13" cx="7" cy="13" r=".7"/>
+      <circle fill="#bbab91" opacity=".09" cx="24" cy="27" r=".6"/>
+    </pattern>
+    <marker id="walk-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="2.2" markerHeight="2.2" orient="auto">
+      <path d="M0 0 10 5 0 10z" fill="#943d29"/>
+    </marker>
+    <marker id="park-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="2.2" markerHeight="2.2" orient="auto">
+      <path d="M0 0 10 5 0 10z" fill="#27726f"/>
+    </marker>
+    <style>
+      svg { fill: #4a362b; }
+      text { font-family: 'Noto Sans', sans-serif; }
+      .label { font-size: 20px; font-weight: 650; }
+      .hint { font-size: 17px; font-weight: 500; }
+      .route-walk, .route-park { fill:none; stroke-width:9; stroke-linejoin:round; stroke-linecap:round; }
+      .route-walk { stroke:#943d29; marker-end:url(#walk-arrow); }
+      .route-park { stroke:#27726f; marker-end:url(#park-arrow); }
+      .route-outline { fill:none;stroke:#fffaf0;stroke-width:17;stroke-linejoin:round;stroke-linecap:round; }
+    </style>
+  </defs>
+
+  <rect width="720" height="1000" fill="#f6f0e3"/>
+  <rect width="720" height="1000" fill="url(#paper)"/>
+
+  <text x="36" y="54" font-size="33" font-weight="750" fill="#663622">Đến hội trường lớn</text>
+  <text x="36" y="88" font-size="21" fill="#765743">HCM-UTE · Cổng Võ Văn Ngân</text>
+
+  <g font-size="19" font-weight="650">
+    <path d="M38 126h43" stroke="#943d29" stroke-width="7" stroke-linecap="round" marker-end="url(#walk-arrow)"/>
+    <text x="100" y="133">Đi bộ từ cổng</text>
+    <path d="M365 126h43" stroke="#27726f" stroke-width="7" stroke-linecap="round" marker-end="url(#park-arrow)"/>
+    <text x="427" y="133">Xe máy đến bãi</text>
+    <path d="M365 158h43" stroke="#27726f" stroke-width="6" stroke-dasharray="8 6" stroke-linecap="round" marker-end="url(#park-arrow)"/>
+    <text x="427" y="165">Đi bộ sau gửi xe</text>
+  </g>
+
+  <rect x="30" y="184" width="660" height="658" rx="22" fill="#e6e9d9" stroke="#c9c1aa" stroke-width="2"/>
+
+  <!-- Keep the campus plan in the approximate orientation of the provided map. -->
+  <g fill="none" stroke="#d0c8b6" stroke-width="40" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M185 789V750L112 674V352L250 266"/>
+    <path d="M185 750H557Q577 750 588 728V425Q588 408 570 408H362L281 319"/>
+  </g>
+  <g fill="none" stroke="#fcf8ee" stroke-width="31" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M185 789V750L112 674V352L250 266"/>
+    <path d="M185 750H557Q577 750 588 728V425Q588 408 570 408H362L281 319"/>
+  </g>
+
+  <!-- Major landmarks. -->
+  <g>
+    <rect x="239" y="215" width="252" height="111" rx="12" fill="#fff7e5" stroke="#a55e3c" stroke-width="3"/>
+    <path d="M336 258v-14l29-15 29 15v14M345 252v20m20-20v20m20-20v20M334 272h62" fill="none" stroke="#98503a" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="365" y="304" font-size="23" font-weight="750" text-anchor="middle" fill="#873c2b">Hội trường lớn</text>
+    <circle cx="245" cy="265" r="7" fill="#943d29" stroke="#fffaf0" stroke-width="3"/>
+    <circle cx="283" cy="322" r="7" fill="#27726f" stroke="#fffaf0" stroke-width="3"/>
+  </g>
+
+  <g fill="#d6cebb" stroke="#b9ac94" stroke-width="2">
+    <rect x="174" y="449" width="206" height="129" rx="9"/>
+    <path d="M187 465h180M187 481h180" opacity=".55"/>
+    <rect x="199" y="591" width="106" height="51" rx="7"/>
+    <rect x="317" y="591" width="63" height="51" rx="7"/>
+  </g>
+  <text x="277" y="534" text-anchor="middle" class="label" fill="#756653">Khu nhà trường</text>
+
+  <g>
+    <rect x="409" y="458" width="155" height="220" rx="12" fill="#b8cdb0" stroke="#93b28b" stroke-width="2"/>
+    <rect x="424" y="472" width="125" height="191" rx="4" fill="none" stroke="#eef2db" stroke-width="2"/>
+    <path d="M424 567h125M457 472v24h59v-24M457 663v-24h59v24" fill="none" stroke="#eef2db" stroke-width="2"/>
+    <circle cx="486.5" cy="567" r="17" fill="none" stroke="#eef2db" stroke-width="2"/>
+    <rect x="439" y="523" width="95" height="38" rx="7" fill="#e5ecd8"/>
+    <text x="486" y="548" text-anchor="middle" font-size="19" font-weight="700" fill="#526e4d">Sân bóng</text>
+  </g>
+
+  <g>
+    <rect x="586" y="462" width="78" height="226" rx="10" fill="#dce9dd" stroke="#649587" stroke-width="2.5"/>
+    <g fill="#b5c9bd" stroke="#90ac9e">
+      <rect x="599" y="482" width="52" height="14" rx="3"/>
+      <rect x="599" y="502" width="52" height="14" rx="3"/>
+      <rect x="599" y="522" width="52" height="14" rx="3"/>
+      <rect x="599" y="542" width="52" height="14" rx="3"/>
+      <rect x="599" y="562" width="52" height="14" rx="3"/>
+      <rect x="599" y="582" width="52" height="14" rx="3"/>
+      <rect x="599" y="602" width="52" height="14" rx="3"/>
+    </g>
+    <rect x="584" y="627" width="82" height="49" rx="8" fill="#27726f"/>
+    <text x="625" y="647" font-size="18" font-weight="750" text-anchor="middle" fill="#fffaf0">Bãi giữ</text>
+    <text x="625" y="666" font-size="18" font-weight="750" text-anchor="middle" fill="#fffaf0">xe máy</text>
+  </g>
+
+  <!-- Other orientation points. -->
+  <g>
+    <rect x="42" y="436" width="50" height="78" rx="8" fill="#f6e7d0" stroke="#ae8858" stroke-width="1.5"/>
+    <path d="M54 452h26l-4-8H58zM55 453v16h24v-16M63 469v-9h8v9" fill="none" stroke="#9b713a" stroke-width="2.2" stroke-linecap="round"/>
+    <text x="67" y="487" text-anchor="middle" font-size="15" font-weight="750">Cửa</text>
+    <text x="67" y="505" text-anchor="middle" font-size="15" font-weight="750">hàng</text>
+
+    <rect x="264" y="768" width="193" height="47" rx="8" fill="#faeed8" stroke="#ae8858" stroke-width="1.5"/>
+    <path d="M277 789h19l-3-7h-13zM278 790v13h17v-13M284 803v-7h5v7" fill="none" stroke="#9b713a" stroke-width="2" stroke-linecap="round"/>
+    <text x="307" y="797" font-size="17" font-weight="650" fill="#765743">Cửa hàng tiện lợi</text>
+  </g>
+
+  <!-- Pedestrian route: from the gate up the west side, then into the hall. -->
+  <path class="route-outline" d="M179 785v-35L112 674V352L236 275"/>
+  <path class="route-walk" d="M179 785v-35L112 674"/>
+  <path class="route-walk" d="M112 654V374"/>
+  <path class="route-walk" d="M112 354L236 275"/>
+  <rect x="74" y="570" width="76" height="31" rx="15.5" fill="#fffaf0" stroke="#943d29" stroke-width="1.5"/>
+  <text x="112" y="591" text-anchor="middle" font-size="17" font-weight="700" fill="#943d29">Đi bộ</text>
+
+  <!-- Motorcycle entry and the return walking route. -->
+  <path class="route-outline" d="M191 785v-35H553Q588 750 588 716V690"/>
+  <path class="route-park" d="M191 785v-35H359"/>
+  <path class="route-park" d="M379 750H553Q588 750 588 716V690"/>
+  <path class="route-outline" d="M588 460V427Q588 408 570 408H362L286 326"/>
+  <path class="route-park" d="M588 460V427Q588 408 570 408H372" stroke-dasharray="12 10"/>
+  <path class="route-park" d="M350 395L286 326" stroke-dasharray="12 10"/>
+  <rect x="389" y="365" width="182" height="31" rx="15.5" fill="#f5faf3" stroke="#27726f" stroke-width="1.5"/>
+  <text x="480" y="386" text-anchor="middle" font-size="17" font-weight="700" fill="#27726f">Đi bộ sau gửi xe</text>
+
+  <!-- The gate is the shared start of both routes. -->
+  <g>
+    <rect x="78" y="794" width="166" height="38" rx="9" fill="#fff7e5" stroke="#9b562e" stroke-width="2"/>
+    <path d="M91 814v-13h24v13M87 801h32M95 814v-9m16 9v-9" stroke="#98503a" stroke-width="2.4" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+    <text x="125" y="819" font-size="18" font-weight="750" fill="#803f26">Cổng trường</text>
+  </g>
+
+  <rect x="30" y="852" width="660" height="36" rx="9" fill="#d0c7b7"/>
+  <path d="M50 870H670" stroke="#f8f3e7" stroke-width="2" stroke-dasharray="11 10"/>
+  <rect x="257" y="854" width="206" height="33" rx="6" fill="#d0c7b7"/>
+  <text x="360" y="876" text-anchor="middle" font-size="19" font-weight="700">Đường Võ Văn Ngân</text>
+  <text x="36" y="928" font-size="20" font-weight="700" fill="#9a442b">Đi bộ</text>
+  <text x="116" y="928" font-size="19">Theo đường bên trái cổng đến hội trường.</text>
+  <text x="36" y="958" font-size="20" font-weight="700" fill="#27726f">Xe máy</text>
+  <text x="116" y="958" font-size="19">Rẽ phải gửi xe, rồi men phía trên sân bóng.</text>
+  <text x="36" y="986" font-size="14" fill="#826f5b">Sơ đồ minh họa vị trí tương đối, không theo tỷ lệ.</text>
+</svg>

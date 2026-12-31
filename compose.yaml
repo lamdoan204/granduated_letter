@@ -1,0 +1,19 @@
+services:
+  app:
+    build: .
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3100/').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 30s
+      start_period: 10s
+      timeout: 5s
+      retries: 3
+    environment:
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:?Hãy đặt ADMIN_PASSWORD trong tệp .env}
+    ports:
+      - "127.0.0.1:3100:3100"
+    volumes:
+      - invitations_data:/app/data
+
+volumes:
+  invitations_data:

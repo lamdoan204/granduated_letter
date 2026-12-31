@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gửi Minh Anh · Lễ tốt nghiệp của Lâm</title>
+<link rel="stylesheet" href="public/album.css">
+<link rel="stylesheet" href="public/gathering.css">
+<style>
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;color:#5f3522;background:#f6f0e2;font:18px/1.65 Georgia,'Times New Roman',serif}
+button,input,textarea{font:inherit}
+button,a{color:inherit}
+button{cursor:pointer}
+.demo-nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem;padding:1rem 5% 0;position:relative;z-index:2}
+.demo-nav b{font:600 24px Lam,cursive;color:#7d2f16}
+.demo-nav div{display:flex;align-items:center;gap:1.2rem;flex-wrap:wrap}
+.demo-nav a{color:#795438;font:600 14px/1.4 Georgia,serif;text-decoration:underline;text-underline-offset:4px}
+#music{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0;border:0;background:none;font:600 14px/1.4 Georgia,serif;color:#795438;text-decoration:underline;text-underline-offset:4px}
+#music span{font-size:17px;color:#7d2f16}
+#music [data-music-label]{font-size:inherit;color:inherit}
+footer{text-align:center;padding:24px;font:13px/1.6 Arial;color:#805339}
+footer a{color:inherit}
+</style>
+<main class="invitation paper" id="top">
+<nav class="demo-nav"><b>Lâm · 2027</b><div><a href="#wishes">Lời chúc ↓</a><button id="music" type="button" data-music-toggle aria-pressed="true"><span class="vinyl" data-vinyl aria-hidden="true"></span><span data-music-label>Tắt nhạc</span></button><span class="music-error" data-music-error role="status"></span></div></nav>
+<div class="stage">
+  <div class="petals" aria-hidden="true">
+    <span class="petal"></span><span class="petal"></span><span class="petal"></span><span class="petal"></span><span class="petal"></span><span class="petal"></span><span class="petal"></span><span class="petal"></span>
+    <span class="petal"></span><span class="petal"></span><span class="petal"></span><span class="petal"></span><span class="petal"></span><span class="petal"></span><span class="petal"></span><span class="petal"></span>
+    <span class="petal"></span><span class="petal"></span><span class="petal"></span><span class="petal"></span><span class="petal"></span><span class="petal"></span><span class="petal"></span><span class="petal"></span>
+  </div>
+  <a class="wishes-shortcut" href="#wishes">Bảng lời chúc ↓</a>
+  <div class="spread">
+    <div class="posterPane">
+      <div class="collage">
+        <img src="public/lam.png" alt="Thiệp mời lễ tốt nghiệp của Đoàn Quang Lâm" width="1414" height="2000">
+        <span class="guest-name">Minh Anh</span>
+        <span class="poster-time" aria-label="Giờ làm lễ: Chưa chốt">: Chưa chốt</span>
+        <span class="poster-date" aria-label="Ngày làm lễ: Chưa chốt">: Chưa chốt</span>
+      </div>
+    </div>
+    <div class="letterPane">
+      <section class="message" data-chapter="letter" aria-labelledby="letter-message">
+        <div class="letterBody">
+          <h2 id="letter-message">Minh Anh ơi,</h2>
+          <p class="note">Nhớ những hôm tụi mình ngồi ở quán quen, hẹn nhau ra trường sẽ chụp một tấm ảnh thật đẹp không? Ngày ấy đến rồi.
+
+Mình để dành một chỗ bên cạnh cho cậu. Đến chụp cùng mình nhé!</p>
+          <p class="signature">Đoàn Quang Lâm</p>
+        </div>
+      </section>
+      <section class="meeting" data-chapter="schedule" aria-labelledby="schedule-title">
+        <div class="noteSheet">
+          <div class="meetingHead">
+            <h2 id="schedule-title">Hẹn gặp cậu</h2>
+            <p class="dateLine">Tháng 01 · 2027</p>
+          </div>
+          <dl class="times">
+            <div><dt>Giờ làm lễ</dt><dd>Chưa chốt</dd></div>
+            <div><dt>Giờ hẹn</dt><dd>Chưa chốt</dd></div>
+          </dl>
+          <h3>Trường ĐH Công Nghệ Kỹ Thuật TP Hồ Chí Minh</h3>
+          <dl class="details">
+            <div><dt>Cổng vào</dt><dd>Cổng chính Võ Văn Ngân</dd></div>
+            <div><dt>Địa điểm gặp</dt><dd>Hội trường lớn</dd></div>
+          </dl>
+          <div class="mapRow">
+            <address>01 Võ Văn Ngân, TP Hồ Chí Minh</address>
+            <div class="actions">
+              <a class="button" href="https://www.google.com/maps/search/?api=1&amp;query=C%E1%BB%95ng+ch%C3%ADnh+HCM-UTE+V%C3%B5+V%C4%83n+Ng%C3%A2n" target="_blank" rel="noopener noreferrer">Mở Google Maps <span aria-hidden="true">↗</span></a>
+              <button type="button" class="copy" id="copy-address">Sao chép địa chỉ</button>
+            </div>
+          </div>
+          <p class="status" role="status" id="copy-status"></p>
+        </div>
+      </section>
+    </div>
+  </div>
+</div>
+
+<section class="wishes" id="wishes" aria-labelledby="wishes-title">
+  <div class="wishes-head">
+    <div>
+      <h2 id="wishes-title">Bảng lời chúc</h2>
+      <p class="wishes-note" id="demo-wish-scope">Bản demo: lời chúc chỉ lưu tạm trên trang này; tải lại sẽ mất.</p>
+    </div>
+    <button type="button" class="wishes-open" id="open-wish" aria-expanded="false">Viết lời chúc</button>
+  </div>
+  <form class="wish-form" id="wish-form" hidden>
+    <label>Tên hiển thị (không bắt buộc)
+      <input id="wish-name" maxlength="50" placeholder="Ẩn danh" autocomplete="off">
+    </label>
+    <label>Lời chúc
+      <textarea id="wish-message" maxlength="500" rows="4" required aria-describedby="wish-public wish-error"></textarea>
+    </label>
+    <p class="wishes-note" id="wish-public">Chỉ hiện trên trang demo này.</p>
+    <p class="wish-error" id="wish-error" role="alert"></p>
+    <div class="wish-actions">
+      <button type="submit" class="wish-submit" id="wish-submit">Dán lên bảng</button>
+      <button type="button" class="wish-cancel" id="cancel-wish">Hủy</button>
+    </div>
+  </form>
+  <p class="wishes-empty" id="wishes-empty">Chưa có lời chúc nào.</p>
+  <ul class="wishes-board" id="wishes-board"></ul>
+  <div class="wishes-actions">
+    <button type="button" class="wishes-more" id="load-more" hidden>Tải thêm lời chúc</button>
+  </div>
+</section>
+<section class="place-map" aria-labelledby="place-map-title">
+  <h2 id="place-map-title">Đến chỗ hẹn</h2>
+  <iframe title="Bản đồ Trường Đại học Công nghệ Kỹ thuật Thành phố Hồ Chí Minh" src="https://www.google.com/maps?q=Tr%C6%B0%E1%BB%9Dng%20%C4%90%E1%BA%A1i%20h%E1%BB%8Dc%20C%C3%B4ng%20ngh%E1%BB%87%20K%E1%BB%B9%20thu%E1%BA%ADt%20Th%C3%A0nh%20ph%E1%BB%91%20H%E1%BB%93%20Ch%C3%AD%20Minh%2C%201%20V%C3%B5%20V%C4%83n%20Ng%C3%A2n%2C%20Th%E1%BB%A7%20%C4%90%E1%BB%A9c%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh&amp;z=16&amp;output=embed" loading="lazy"></iframe>
+  <figure>
+    <a href="public/campus-guide/so-do.svg" target="_blank" rel="noopener noreferrer" aria-label="Sơ đồ đường đi trong trường, mở xem lớn"><img src="public/campus-guide/so-do.svg" alt="Sơ đồ đường đi từ cổng Võ Văn Ngân đến hội trường lớn" loading="lazy"></a>
+    <figcaption>Sơ đồ đường đi trong trường — nhấn để xem lớn.</figcaption>
+  </figure>
+</section>
+</main>
+<footer>Thiệp mẫu · Lời nhắn minh họa · <a href="#top">↑ Về đầu thư</a></footer>
+
+<audio id="bg-music" data-music-audio src="public/nhac_nen_LE_TOT_NGHIEP.m4a" preload="none" loop></audio>
+<script src="public/journey.js"></script>
+<script src="public/music.js"></script>
+<script>window.mountBackgroundMusic({button: document.querySelector('[data-music-toggle]'), audio: document.querySelector('[data-music-audio]'), status: document.querySelector('[data-music-error]')})</script>
+<script>
+document.querySelectorAll('.petal').forEach(petal => {
+  const tones = ['#c65d3b', '#c94f6d', '#d9934e', '#b84a39', '#cf7a5a', '#bd5a78']
+  const dur = 18 + Math.random() * 12
+  petal.style.setProperty('--x', (Math.random() * 96).toFixed(1) + '%')
+  petal.style.setProperty('--size', (18 + Math.random() * 12).toFixed(1) + 'px')
+  petal.style.setProperty('--dur', dur.toFixed(1) + 's')
+  petal.style.setProperty('--delay', (-Math.random() * dur).toFixed(1) + 's')
+  petal.style.setProperty('--drift', (Math.random() * 3 - 1.5).toFixed(2) + 'rem')
+  petal.style.setProperty('--tilt', (Math.random() * 100 - 50).toFixed(1) + 'deg')
+  petal.style.setProperty('--tone', tones[Math.floor(Math.random() * tones.length)])
+})
+</script>
+<script>
+const copyButton = document.getElementById('copy-address')
+const copyStatus = document.getElementById('copy-status')
+copyButton.onclick = async () => {
+  try {
+    await navigator.clipboard.writeText('01 Võ Văn Ngân, TP Hồ Chí Minh')
+    copyStatus.textContent = 'Đã sao chép địa chỉ.'
+  } catch {
+    copyStatus.textContent = 'Bạn có thể bôi đen địa chỉ ở trên để sao chép.'
+  }
+}
+
+const wishes = []
+let nextId = 1
+let visible = 6
+let submitting = false
+const board = document.getElementById('wishes-board')
+const empty = document.getElementById('wishes-empty')
+const loadMore = document.getElementById('load-more')
+const openButton = document.getElementById('open-wish')
+const form = document.getElementById('wish-form')
+const nameInput = document.getElementById('wish-name')
+const messageInput = document.getElementById('wish-message')
+const errorText = document.getElementById('wish-error')
+const submitButton = document.getElementById('wish-submit')
+
+function escapeNode(tag, className, text) {
+  const node = document.createElement(tag)
+  if (className) node.className = className
+  node.textContent = text
+  return node
+}
+
+function renderBoard() {
+  board.replaceChildren(...wishes.slice(0, visible).map(wish => {
+    const item = document.createElement('li')
+    item.className = 'wish' + (wish.fresh ? ' is-new' : '')
+    item.dataset.tone = String(wish.id % 3)
+    item.style.setProperty('--tilt', (((wish.id * 37) % 5 - 2) * .5) + 'deg')
+    item.append(escapeNode('strong', 'wish-name', wish.name), escapeNode('p', 'wish-message', wish.message))
+    return item
+  }))
+  wishes.forEach(wish => { wish.fresh = false })
+  empty.hidden = wishes.length > 0
+  loadMore.hidden = wishes.length <= visible
+  loadMore.disabled = false
+  loadMore.textContent = 'Tải thêm lời chúc'
+}
+
+function closeForm() {
+  form.hidden = true
+  openButton.hidden = false
+  openButton.setAttribute('aria-expanded', 'false')
+  nameInput.value = ''
+  messageInput.value = ''
+  errorText.textContent = ''
+  openButton.focus()
+}
+
+openButton.onclick = () => {
+  form.hidden = false
+  openButton.hidden = true
+  openButton.setAttribute('aria-expanded', 'true')
+  messageInput.focus()
+}
+document.getElementById('cancel-wish').onclick = closeForm
+loadMore.onclick = () => {
+  visible += 6
+  loadMore.disabled = true
+  loadMore.textContent = 'Đang tải…'
+  renderBoard()
+}
+form.onsubmit = event => {
+  event.preventDefault()
+  if (submitting) return
+  const name = nameInput.value.trim() || 'Ẩn danh'
+  const message = messageInput.value.trim()
+  if ([...name].length > 50) { errorText.textContent = 'Tên hiển thị tối đa 50 ký tự.'; return }
+  if ([...message].length < 1) { errorText.textContent = 'Hãy nhập lời chúc trước khi dán lên bảng.'; return }
+  if ([...message].length > 500) { errorText.textContent = 'Lời chúc tối đa 500 ký tự.'; return }
+  submitting = true
+  submitButton.disabled = true
+  submitButton.textContent = 'Đang gửi…'
+  const id = nextId++
+  wishes.unshift({ id, name, message, fresh: true })
+  errorText.textContent = ''
+  renderBoard()
+  submitting = false
+  submitButton.disabled = false
+  submitButton.textContent = 'Dán lên bảng'
+  closeForm()
+}
+renderBoard()
+</script>
+</body>
+</html>

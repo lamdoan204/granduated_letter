@@ -1,0 +1,7 @@
+* { box-sizing: border-box }
+body { margin: 0; background: #faf5e9; color: #663622; font-family: Arial, sans-serif }
+button, input, textarea { font: inherit }
+button { cursor: pointer }
+button:disabled { cursor: default }
+main.message { max-width: 32rem; margin: 24vh auto; padding: 2rem; text-align: center; line-height: 1.6 }
+main.message h1 { font-family: Georgia, serif }
